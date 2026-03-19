@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Virtual</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-address-book"></i>
+                <h1>Agenda Virtual</h1>
+            </div>
+            <p class="tagline">Organiza tus contactos de forma sencilla y segura</p>
+        </header>
+
+        <main class="main-content">
+            <section class="form-section">
+                <h2><i class="fas fa-user-plus"></i> Nuevo Contacto</h2>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name"><i class="fas fa-user"></i> Nombre Completo *</label>
+                        <input type="text" id="name" name="name" required placeholder="Ej: Juan Pérez">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone"><i class="fas fa-phone"></i> Teléfono *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Ej: +34 600 123 456">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                            <input type="email" id="email" name="email" placeholder="Ej: contacto@ejemplo.com">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="notes"><i class="fas fa-sticky-note"></i> Notas</label>
+                        <textarea id="notes" name="notes" rows="3" placeholder="Información adicional..."></textarea>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-save"></i> Guardar Contacto
+                        </button>
+                        <button type="button" id="clearForm" class="btn btn-secondary">
+                            <i class="fas fa-broom"></i> Limpiar
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="contacts-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-users"></i> Mis Contactos</h2>
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="searchInput" placeholder="Buscar contactos...">
+                    </div>
+                </div>
+                
+                <div class="stats">
+                    <span id="totalContacts">Total: 0 contactos</span>
+                    <span id="filteredContacts">Mostrando: 0</span>
+                </div>
+                
+                <div class="contacts-grid" id="contactsContainer">
+                    <!-- Los contactos se cargarán aquí dinámicamente -->
+                    <div class="empty-state">
+                        <i class="fas fa-address-book fa-3x"></i>
+                        <h3>No hay contactos aún</h3>
+                        <p>Agrega tu primer contacto usando el formulario</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Agenda Virtual &copy; <span id="currentYear"></span> - Diseñado para cuidar tu vista</p>
+            <p class="footer-note"><i class="fas fa-eye"></i> Modo oscuro activo</p>
+        </footer>
+    </div>
+
+    <!-- Modal para editar -->
+    <div id="editModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-edit"></i> Editar Contacto</h3>
+                <span class="close-modal">&times;</span>
+            </div>
+            <form id="editForm" class="contact-form">
+                <input type="hidden" id="editId">
+                <div class="form-group">
+                    <label for="editName">Nombre Completo *</label>
+                    <input type="text" id="editName" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="editPhone">Teléfono *</label>
+                        <input type="tel" id="editPhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="editEmail">Email</label>
+                        <input type="email" id="editEmail">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="editNotes">Notas</label>
+                    <textarea id="editNotes" rows="3"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Actualizar</button>
+                    <button type="button" class="btn btn-secondary close-modal">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

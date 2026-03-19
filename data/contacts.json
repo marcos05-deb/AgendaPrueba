@@ -1,0 +1,55 @@
+{
+  "contacts": [
+    {
+      "id": 1,
+      "name": "Ana García López",
+      "phone": "+34 611 223 344",
+      "email": "ana.garcia@email.com",
+      "notes": "Compañera de trabajo. Reunión los martes.",
+      "createdAt": "2024-01-15T10:30:00.000Z",
+      "updatedAt": "2024-03-20T14:25:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Carlos Martínez Ruiz",
+      "phone": "+34 622 334 455",
+      "email": "carlos.martinez@empresa.com",
+      "notes": "Jefe de proyecto. Contactar por email preferiblemente.",
+      "createdAt": "2024-02-10T09:15:00.000Z",
+      "updatedAt": "2024-03-18T11:40:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "María Fernández Sol",
+      "phone": "+34 633 445 566",
+      "email": "maria.fdez@hotmail.com",
+      "notes": "Amiga de la universidad. Cumpleaños: 15 de Julio.",
+      "createdAt": "2024-01-05T16:20:00.000Z",
+      "updatedAt": "2024-03-22T08:10:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "David Rodríguez Méndez",
+      "phone": "+34 644 556 677",
+      "email": "david.rm@consultoria.com",
+      "notes": "Contacto de negocios. Especialista en marketing digital.",
+      "createdAt": "2024-03-01T12:00:00.000Z",
+      "updatedAt": "2024-03-15T17:30:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Laura Sánchez Pérez",
+      "phone": "+34 655 667 788",
+      "email": "laura.sp@gmail.com",
+      "notes": "Vecina. Llave de repuesto en caso de emergencia.",
+      "createdAt": "2023-12-20T18:45:00.000Z",
+      "updatedAt": "2024-03-10T10:15:00.000Z"
+    }
+  ],
+  "metadata": {
+    "totalContacts": 5,
+    "lastUpdated": "2024-03-25T09:00:00.000Z",
+    "version": "1.0.0",
+    "description": "Base de datos de contactos para Agenda Virtual"
+  }
+}

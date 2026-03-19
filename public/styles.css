@@ -1,0 +1,26 @@
+# 1. Navega a tu carpeta del proyecto
+cd output/AgendaPrueba
+
+# 2. Inicializa git
+git init
+
+# 3. Configura tu usuario (si no lo has hecho)
+git config user.name "TuNombre"
+git config user.email "tu@email.com"
+
+# 4. Agrega todos los archivos
+git add .
+
+# 5. Haz el primer commit
+git commit -m "Initial commit: Agenda Virtual completa con interfaz oscura"
+
+# 6. Crea el repositorio en GitHub (ejecuta esto en terminal)
+#    Reemplaza TU_USUARIO con tu nombre de usuario de GitHub
+curl -u TU_USUARIO https://api.github.com/user/repos -d '{"name":"AgendaPrueba", "description":"Agenda Virtual con interfaz oscura y almacenamiento local", "private":false}'
+
+# 7. Conecta tu repositorio local con GitHub
+git remote add origin https://github.com/TU_USUARIO/AgendaPrueba.git
+
+# 8. Sube todo a GitHub
+git branch -M main
+git push -u origin main
